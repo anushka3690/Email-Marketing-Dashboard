@@ -2,6 +2,11 @@
 
 This project analyzes the performance of an **email marketing campaign** using data from three CSV files — `opened`, `clicked`, and `details`. The goal was to clean, process, and combine the datasets, then visualize the results in an **interactive Excel dashboard** to find actionable insights.
 
+## Portfolio summary
+
+This project demonstrates a practical analytics workflow: reconcile campaign event tables, flag inconsistent click/open records, create a cleaned analysis dataset, and present engagement patterns in an interactive Excel dashboard. It connects data preparation to questions about audience, content, timing, and campaign cost.
+
+The observations below are descriptive patterns in this dataset, not causal findings or quantified guarantees of campaign lift.
 
 
 ## Data Preparation & Cleaning
